@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zana’s Relish | Cakes, Small Chops &amp; Surprise Packages</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6f0;--ink:#2b1620;--muted:#6e5560;--pink:#e8559a;--orange:#f5a21a;--card:#fff;--line:#f1dcd2;--navy:#1d2433;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171c2a;--ink:#fdeef4;--muted:#c3b0bb;--pink:#ff7ab5;--card:#222a3d;--line:#38425a}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font:800 22px 'Bricolage Grotesque',sans-serif;color:var(--pink)}
+.btn{display:inline-block;background:var(--pink);color:#fff;padding:12px 22px;border-radius:999px;font-weight:500;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.hero{display:grid;gap:28px;align-items:center;padding:20px 0 52px}
+@media(min-width:760px){.hero{grid-template-columns:1.2fr 1fr}}
+.hero h1{font-size:clamp(38px,8vw,64px);font-weight:800;letter-spacing:-1.5px}
+.hero p{color:var(--muted);max-width:30em;margin:16px 0 24px}
+.hero img{width:100%;max-width:380px;margin:0 auto;display:block;border-radius:28px;box-shadow:0 14px 40px rgba(29,36,51,.3)}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px}.hero .btn.alt{margin-left:0}
+section{padding:40px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 20px}
+.grid{display:grid;gap:16px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ph{height:130px;display:grid;place-items:center;font-size:44px}
+.card div.b{padding:16px 18px 20px}
+.card h3{font-size:21px;margin-bottom:6px}.card p{margin:0 0 10px;color:var(--muted);font-size:15px}
+.price{font-weight:500;color:var(--pink)}
+ol{padding-left:22px;max-width:36em}li{margin-bottom:8px}
+form{display:grid;gap:12px;max-width:440px}
+label{font-weight:500;font-size:15px;display:grid;gap:4px}
+input,select{font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+footer{padding:32px 0 40px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+footer a{color:var(--pink)}
+
+/* Zana’s Relish colourful bakery refresh */
+:root{--bg:#fff5f8;--ink:#351322;--muted:#765567;--pink:#ec1680;--orange:#ffb23f;--card:#fff;--line:#f6cfe0}
+body{background:radial-gradient(circle at 8% 5%,#ffe0ed 0,transparent 28%),linear-gradient(180deg,#fff7fa 0%,#fff1f5 100%)}
+header{padding:20px 0}.logo{font-size:27px;letter-spacing:-.5px;text-shadow:0 2px 0 #ffe1ed}
+.btn{background:linear-gradient(135deg,#ff4a9b,#c90062);box-shadow:0 7px 18px rgba(201,0,98,.18);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,0,98,.24)}
+.hero{padding:28px 0 56px}.hero h1{color:#68143d}.hero h1:after{content:' ♥';color:var(--pink);font-size:.58em;white-space:nowrap}
+.hero img{max-width:440px;aspect-ratio:1/1;object-fit:cover;border:7px solid #fff;box-shadow:0 16px 42px rgba(170,35,95,.2)}
+section{border-top:1px solid #f3c9dc}section h2{color:#831449}
+.card{box-shadow:0 8px 24px rgba(117,30,75,.08);border-color:#f4c9dc;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(117,30,75,.14)}
+.ph{height:185px;padding:0;overflow:hidden;background:#ffe5ef!important}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card div.b{padding:16px 18px 20px}.price{font-weight:800}
+#order{background:linear-gradient(135deg,#ffe1ed,#fff8fb);border:1px solid #f6c7dc;border-radius:24px;padding:28px;margin:28px 0}
+input,select{border-color:#edbfd3}input:focus,select:focus{border-color:var(--pink)}
+footer{background:#641039;color:#ffeaf3;border-radius:22px 22px 0 0;padding:28px 22px;margin-top:30px}footer a{color:#ffd0e4}
+@media(max-width:600px){.hero{gap:22px}.hero img{max-width:100%}.ph{height:160px}header .logo{font-size:23px}}
+
+</style></head><body><div class="wrap">
+<header><span class="logo">Zana’s Relish</span><a class="btn" href="#order">Order now</a></header>
+
+<div class="hero"><div>
+<h1>Cakes made with love, delivered fresh.</h1>
+<p>Birthday cakes, small chops, snacks and surprise packages from Zana’s Relish, Wudil, Kano State.</p>
+<div class="btns"><a class="btn" href="#order">Order on WhatsApp</a><a class="btn alt" href="tel:08133351332">Call 08133351332</a></div>
+</div><img src="images/pink-rose-cake.jpg" alt="Beautiful pink and cream celebration cake from Zana’s Relish" loading="eager"></div>
+
+<section id="menu"><h2>What we make</h2><p class="sub">Prices are a guide. Final price depends on size and design.</p>
+<div class="grid">
+<div class="card"><div class="ph"><img src="images/birthday-cake.jpg" alt="birthday cake from Zana’s Relish" loading="lazy"></div><div class="b"><h3>Birthday cakes</h3><p>Any flavour and design, with your name on top.</p><span class="price">From ₦20,000</span></div></div>
+<div class="card"><div class="ph"><img src="images/wedding-cake.jpg" alt="wedding cake from Zana’s Relish" loading="lazy"></div><div class="b"><h3>Wedding &amp; event cakes</h3><p>Multi-tier cakes for weddings and big events.</p><span class="price">From ₦80,000</span></div></div>
+<div class="card"><div class="ph"><img src="images/cupcakes.jpg" alt="cupcakes from Zana’s Relish" loading="lazy"></div><div class="b"><h3>Cupcakes</h3><p>Box of 12, decorated in your colours.</p><span class="price">From ₦12,000</span></div></div>
+<div class="card"><div class="ph"><img src="images/small-chops.jpg" alt="small chops from Zana’s Relish" loading="lazy"></div><div class="b"><h3>Small chops</h3><p>Samosa, spring rolls, puff puff and more.</p><span class="price">From ₦15,000</span></div></div>
+<div class="card"><div class="ph"><img src="images/snacks.jpg" alt="snacks from Zana’s Relish" loading="lazy"></div><div class="b"><h3>Snacks</h3><p>Meat pie, doughnuts and other bakes.</p><span class="price">From ₦5,000</span></div></div>
+<div class="card"><div class="ph"><img src="images/surprise-package.jpg" alt="surprise package from Zana’s Relish" loading="lazy"></div><div class="b"><h3>Surprise packages</h3><p>Cake and gifts packed to surprise someone you love.</p><span class="price">From ₦25,000</span></div></div>
+</div></section>
+
+<section><h2>How to order</h2><ol>
+<li>Choose what you want and the date you need it.</li>
+<li>Send us the details on WhatsApp.</li>
+<li>Pay a deposit to confirm your date.</li>
+<li>Collect your order or ask about delivery.</li></ol></section>
+
+<section id="order"><h2>Order on WhatsApp</h2>
+<form id="f">
+<label>Your name<input id="n" required></label>
+<label>What would you like?<select id="c"><option>Birthday cake</option><option>Wedding or event cake</option><option>Cupcakes</option><option>Small chops</option><option>Snacks</option><option>Surprise package</option></select></label>
+<label>Date needed<input id="d" type="date" required></label>
+<button class="btn" type="submit">Send on WhatsApp</button></form></section>
+
+<footer><strong>Zana’s Relish</strong><br>Nigeria Police Academy, Wudil, Kano State<br>
+WhatsApp and calls: <a href="tel:08133351332">08133351332</a></footer>
+</div>
+<script>
+var PHONE="2348133351332";
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
+var customerName=document.getElementById("n").value;
+var choice=document.getElementById("c").value;
+var neededDate=document.getElementById("d").value;
+var m="Hello Zana’s Relish, I’m "+customerName+". I would like to order: "+choice+" for "+neededDate+".";
+window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(m),"_blank");});
+</script></body></html>
